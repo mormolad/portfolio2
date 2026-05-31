@@ -1,0 +1,79 @@
+.terminal {
+  border: var(--border);
+  background: var(--bg-panel);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+  border-bottom: var(--border);
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+}
+
+.hint {
+  color: var(--accent-purple);
+}
+
+.output {
+  flex: 1;
+  padding: 1.25rem;
+  overflow-y: auto;
+  max-height: 320px;
+  color: var(--accent-green);
+  line-height: 1.7;
+}
+
+.line {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.inputRow {
+  display: flex;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-top: var(--border);
+  gap: 0.5rem;
+}
+
+.prompt {
+  color: var(--accent-cyan);
+  white-space: nowrap;
+  font-size: 0.75rem;
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  caret-color: transparent;
+}
+
+.cursor {
+  color: var(--accent-green);
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "terminal-ui",
+    "title": "Retro Terminal UI Kit",
+    "status": "EXPERIMENTAL",
+    "description": "CSS-only CRT effects: scanlines, phosphor glow, blink cursor.",
+    "tags": ["CSS", "Design System"],
+    "link": "https://github.com/example/terminal-ui"
+  },
+  {
+    "id": "agent-swarm",
+    "title": "Agent Swarm Orchestrator",
+    "status": "EXPERIMENTAL",
+    "description": "Multi-agent pipeline с handoff между специализированными агентами.",
+    "tags": ["AI", "Python"],
+    "link": "https://github.com/example/agent-swarm"
+  },
+  {
+    "id": "skill-graph",
+    "title": "Skill Graph Visualizer",
+    "status": "PROTOTYPE",
+    "description": "Интерактивная карта навыков с force-layout и JSON-driven data.",
+    "tags": ["React", "SVG"],
+    "link": "https://github.com/example/skill-graph"
+  },
+  {
+    "id": "noise-shader",
+    "title": "WebGL Noise Overlay",
+    "status": "EXPERIMENTAL",
+    "description": "Лёгкий noise overlay для brutalist UI без тяжёлого canvas.",
+    "tags": ["WebGL", "CSS"],
+    "link": "https://github.com/example/noise-shader"
+  }
+]

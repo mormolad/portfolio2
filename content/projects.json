@@ -1,0 +1,38 @@
+[
+  {
+    "id": "skms",
+    "number": "01",
+    "title": "Skill Management System",
+    "date": "16 May 2026",
+    "type": "Enterprise Platform",
+    "story": "Платформа для крупного промышленного холдинга: матрица компетенций, карьерные траектории, интеграция с HR-системами.",
+    "tech": ["React", "TypeScript", "Django", "PostgreSQL"],
+    "result": "Сокращение времени оценки компетенций на 40%",
+    "image": "/assets/placeholders/project-01.svg",
+    "link": "https://github.com/example/skms"
+  },
+  {
+    "id": "safety-sim",
+    "number": "02",
+    "title": "Behavioral Safety Simulator",
+    "date": "12 Mar 2026",
+    "type": "Industrial Training",
+    "story": "Интерактивный тренажёр поведенческой безопасности для промышленных предприятий с real-time сценариями.",
+    "tech": ["React", "WebSockets", "TypeScript"],
+    "result": "Снижение инцидентов на 23% за 3 месяца",
+    "image": "/assets/placeholders/project-02.svg",
+    "link": "https://github.com/example/safety-sim"
+  },
+  {
+    "id": "ai-portfolio",
+    "number": "03",
+    "title": "AI Portfolio Generator",
+    "date": "01 Feb 2026",
+    "type": "AI Tool",
+    "story": "Генератор портфолио с design constraints и brand kit — от brief до deploy за минуты.",
+    "tech": ["Next.js", "OpenAI", "Vercel"],
+    "result": "MVP за 2 недели, 50+ beta-пользователей",
+    "image": "/assets/placeholders/project-03.svg",
+    "link": "https://github.com/example/ai-portfolio"
+  }
+]

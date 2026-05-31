@@ -1,0 +1,97 @@
+{
+  "prompt": "portfolio@mission-control:~$",
+  "welcome": [
+    "Добро пожаловать в Mission Control Terminal v1.0",
+    "Введите 'help' для списка команд."
+  ],
+  "commands": {
+    "help": {
+      "description": "Список доступных команд",
+      "output": [
+        "Доступные команды:",
+        "  help       — этот список",
+        "  about      — цифровая личность",
+        "  projects   — витрина проектов",
+        "  skills     — карта навыков",
+        "  missions   — текущие миссии",
+        "  tech       — tech arsenal",
+        "  contact    — каналы связи",
+        "  goto <sec> — переход к секции (hero|about|missions|tech|skills|projects|experiments|philosophy|contact)",
+        "  github     — открыть GitHub",
+        "  theme      — переключить тему",
+        "  clear      — очистить терминал"
+      ]
+    },
+    "about": {
+      "description": "Информация о разработчике",
+      "output": [
+        "ROLE: Builder",
+        "STATUS: Online",
+        "MISSION: Building AI-powered systems",
+        "SPECIALIZATION: Full-stack · AI · Enterprise"
+      ]
+    },
+    "projects": {
+      "description": "Список проектов",
+      "action": "listProjects"
+    },
+    "skills": {
+      "description": "Карта навыков",
+      "action": "listSkills"
+    },
+    "missions": {
+      "description": "Текущие миссии",
+      "action": "listMissions"
+    },
+    "tech": {
+      "description": "Tech stack",
+      "action": "listTech"
+    },
+    "contact": {
+      "description": "Контактные каналы",
+      "action": "listContact"
+    },
+    "goto": {
+      "description": "Переход к секции",
+      "args": ["section"],
+      "action": "scroll"
+    },
+    "github": {
+      "description": "Открыть GitHub",
+      "action": "openGithub"
+    },
+    "theme": {
+      "description": "Переключить тему",
+      "action": "toggleTheme"
+    },
+    "clear": {
+      "description": "Очистить терминал",
+      "action": "clear"
+    }
+  },
+  "easterEggs": {
+    "sudo": "Nice try. Permission denied. Operator level required.",
+    "matrix": "Wake up, Neo... Follow the white rabbit.",
+    "hello": "Hello, operator. Systems nominal.",
+    "whoami": "You are a visitor. I am BUILDER-07.",
+    "exit": "There is no exit. Only deeper layers."
+  },
+  "sectionAliases": {
+    "hero": "hero",
+    "about": "about",
+    "missions": "missions",
+    "mission": "missions",
+    "tech": "tech",
+    "arsenal": "tech",
+    "skills": "skills",
+    "network": "skills",
+    "projects": "projects",
+    "showcase": "projects",
+    "experiments": "experiments",
+    "lab": "experiments",
+    "terminal": "terminal",
+    "philosophy": "philosophy",
+    "contact": "contact",
+    "mission-control": "contact"
+  }
+}

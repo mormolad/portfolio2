@@ -1,0 +1,33 @@
+.row {
+  display: grid;
+  grid-template-columns: minmax(120px, 180px) 1fr auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: var(--border);
+  font-size: 0.875rem;
+}
+
+.name {
+  color: var(--accent-cyan);
+  white-space: nowrap;
+}
+
+.bar {
+  letter-spacing: 0.05em;
+  color: var(--accent-green);
+  overflow: hidden;
+}
+
+.level {
+  color: var(--text-muted);
+  min-width: 3rem;
+  text-align: right;
+}
+
+@media (max-width: 640px) {
+  .row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}

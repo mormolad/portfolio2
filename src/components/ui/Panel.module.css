@@ -1,0 +1,29 @@
+.panel {
+  border: var(--border);
+  background: var(--bg-panel);
+  padding: 1.5rem;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.panel:hover {
+  border-color: rgba(234, 234, 234, 0.25);
+}
+
+.green:hover {
+  box-shadow: var(--glow-green);
+  border-color: var(--accent-green);
+}
+
+.cyan:hover {
+  box-shadow: var(--glow-cyan);
+  border-color: var(--accent-cyan);
+}
+
+.purple:hover {
+  box-shadow: var(--glow-purple);
+  border-color: var(--accent-purple);
+}
+
+.none:hover {
+  box-shadow: none;
+}

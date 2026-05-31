@@ -1,0 +1,29 @@
+[
+  {
+    "id": "skms",
+    "module": "SKMS",
+    "title": "Skill Management System",
+    "description": "Enterprise-платформа управления компетенциями и карьерными траекториями.",
+    "status": "ACTIVE",
+    "uptime": "99.98%",
+    "accent": "green"
+  },
+  {
+    "id": "ai-gen",
+    "module": "AIGEN",
+    "title": "AI Website Generator",
+    "description": "Генератор сайтов на базе LLM с design system constraints.",
+    "status": "ACTIVE",
+    "uptime": "99.12%",
+    "accent": "cyan"
+  },
+  {
+    "id": "agents",
+    "module": "AGNTX",
+    "title": "Agent Experiments",
+    "description": "Песочница для multi-agent workflows и tool-calling.",
+    "status": "EXPERIMENTAL",
+    "uptime": "97.40%",
+    "accent": "purple"
+  }
+]

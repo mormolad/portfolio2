@@ -1,0 +1,14 @@
+[
+  { "name": "React", "level": 95, "category": "frontend" },
+  { "name": "Next.js", "level": 90, "category": "frontend" },
+  { "name": "TypeScript", "level": 88, "category": "frontend" },
+  { "name": "Redux", "level": 82, "category": "frontend" },
+  { "name": "Django", "level": 80, "category": "backend" },
+  { "name": "PostgreSQL", "level": 78, "category": "backend" },
+  { "name": "Python", "level": 85, "category": "backend" },
+  { "name": "OpenAI API", "level": 75, "category": "ai" },
+  { "name": "Ollama", "level": 70, "category": "ai" },
+  { "name": "Agents", "level": 72, "category": "ai" },
+  { "name": "GSAP", "level": 68, "category": "frontend" },
+  { "name": "Docker", "level": 65, "category": "devops" }
+]

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700">
+  <rect width="1600" height="700" fill="#121212"/>
+  <rect x="40" y="40" width="1520" height="620" fill="none" stroke="#C084FC" stroke-width="2"/>
+  <text x="80" y="120" fill="#C084FC" font-family="monospace" font-size="20">PROJECT 03</text>
+  <text x="80" y="200" fill="#EAEAEA" font-family="sans-serif" font-size="48" font-weight="900">AI PORTFOLIO GENERATOR</text>
+  <text x="80" y="260" fill="#9CA3AF" font-family="monospace" font-size="16">AI TOOL</text>
+</svg>

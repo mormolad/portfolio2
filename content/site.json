@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "title": "Алексей К. | Builder — Системы для людей и машин",
+    "description": "Портфолио разработчика: AI-системы, enterprise-платформы, интерактивные интерфейсы mission control.",
+    "ogImage": "/assets/placeholders/og.svg",
+    "themeColor": "#0A0A0A"
+  },
+  "identity": {
+    "name": "Алексей К.",
+    "codename": "BUILDER-07"
+  },
+  "hero": {
+    "lines": ["Я СТРОЮ", "СИСТЕМЫ", "ДЛЯ ЛЮДЕЙ", "И МАШИН."],
+    "subtitle": "Full-stack · AI · Enterprise",
+    "console": [
+      "> boot sequence initiated...",
+      "> loading modules [████████░░] 80%",
+      "> neural link established",
+      "> status: ONLINE",
+      "> welcome, operator."
+    ]
+  },
+  "about": {
+    "role": "Builder",
+    "status": "Online",
+    "location": "UTC+3",
+    "currentMission": "Building AI-powered systems",
+    "bio": "15+ лет в промышленности и энергетике. Сейчас проектирую системы, где интерфейс предотвращает ошибки, а AI усиливает человека — не заменяет.",
+    "fields": [
+      { "label": "ROLE", "value": "Builder" },
+      { "label": "STATUS", "value": "Online", "accent": "green" },
+      { "label": "SPECIALIZATION", "value": "AI Systems · Full-stack" },
+      { "label": "CURRENT MISSION", "value": "Building AI-powered systems", "accent": "cyan" }
+    ]
+  },
+  "missionControl": {
+    "headline": "MISSION CONTROL",
+    "status": "AVAILABLE",
+    "location": "EARTH",
+    "nextProject": "UNKNOWN",
+    "cta": "CONTACT CHANNELS OPEN",
+    "channels": [
+      { "id": "telegram", "label": "Telegram", "url": "https://t.me/example", "icon": "tg" },
+      { "id": "github", "label": "GitHub", "url": "https://github.com/example", "icon": "gh" },
+      { "id": "email", "label": "Email", "url": "mailto:hello@example.com", "icon": "mail" }
+    ]
+  },
+  "links": {
+    "github": "https://github.com/example"
+  },
+  "sections": [
+    { "id": "hero", "number": "01", "label": "Hero Terminal" },
+    { "id": "about", "number": "02", "label": "Digital Identity" },
+    { "id": "missions", "number": "03", "label": "Current Missions" },
+    { "id": "tech", "number": "04", "label": "Tech Arsenal" },
+    { "id": "skills", "number": "05", "label": "Skill Network" },
+    { "id": "projects", "number": "06", "label": "Project Showcase" },
+    { "id": "experiments", "number": "07", "label": "Experiment Lab" },
+    { "id": "terminal", "number": "08", "label": "Interactive Terminal" },
+    { "id": "philosophy", "number": "09", "label": "Philosophy" },
+    { "id": "contact", "number": "10", "label": "Mission Control" }
+  ]
+}

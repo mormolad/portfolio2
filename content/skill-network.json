@@ -1,0 +1,28 @@
+{
+  "categories": [
+    {
+      "id": "frontend",
+      "label": "Frontend",
+      "accent": "cyan",
+      "skills": ["React", "Redux", "Next.js", "TypeScript", "GSAP"]
+    },
+    {
+      "id": "backend",
+      "label": "Backend",
+      "accent": "green",
+      "skills": ["Django", "PostgreSQL", "Python", "REST API"]
+    },
+    {
+      "id": "ai",
+      "label": "AI",
+      "accent": "purple",
+      "skills": ["OpenAI", "Ollama", "Agents", "RAG", "Prompt Engineering"]
+    },
+    {
+      "id": "devops",
+      "label": "DevOps",
+      "accent": "green",
+      "skills": ["Docker", "Vercel", "CI/CD", "Linux"]
+    }
+  ]
+}
